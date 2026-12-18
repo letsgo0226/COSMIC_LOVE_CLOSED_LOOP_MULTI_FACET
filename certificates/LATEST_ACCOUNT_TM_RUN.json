@@ -2,23 +2,23 @@
   "machine": "COSMIC_LOVE_ACCOUNT_DEPLOYMENT_TURING_MACHINE",
   "engine": "2-step identity machine + 257-Godel (original program)",
   "owner": "letsgo0226",
-  "timestamp": "2026-12-17T23:59:52Z",
+  "timestamp": "2026-12-18T04:26:50Z",
   "trigger": "schedule",
-  "run_id": "50188180705",
-  "tape_cells_scanned": 209,
+  "run_id": "50224673642",
+  "tape_cells_scanned": 210,
   "tape_truncated": false,
   "inventory": {
     "visibility_scope": "public_only",
     "token_kind": "repository",
     "tape_truncated": false,
-    "inventory_fetched_at": 1797551987.475675,
+    "inventory_fetched_at": 1797568007.1870127,
     "account_wide_coverage_verified": false,
     "cache_used": false
   },
   "controller_ok": true,
   "deployment_performed": false,
   "deployment_ok": false,
-  "steps": 222,
+  "steps": 223,
   "H_formal": 0,
   "all_validated": true,
   "interpretation": {
@@ -691,1066 +691,1074 @@
     {
       "i": 76,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Gemini-3.1-Capsule.sh",
+      "repo": "letsgo0226/G-Omega.sh",
       "validated": true,
-      "s_prefix": "TAPE[76] repo=letsgo0226/Gemini-3.1-Capsule.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1bc6bf3d847070e3e43a2fd6f141bc14f4bf362289977f"
+      "s_prefix": "TAPE[76] repo=letsgo0226/G-Omega.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1a9c3fa67d9f1e96718c26d8aeb216a99133b148f9407a"
     },
     {
       "i": 77,
       "kind": "tape_cell",
-      "repo": "letsgo0226/GHP-Omega.sh",
+      "repo": "letsgo0226/Gemini-3.1-Capsule.sh",
       "validated": true,
-      "s_prefix": "TAPE[77] repo=letsgo0226/GHP-Omega.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1ad192c20a40da86558f97725044c2e3bb3562d942d591"
+      "s_prefix": "TAPE[77] repo=letsgo0226/Gemini-3.1-Capsule.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1bc6bf3d847070f82fe8dad3eac61746e54d60ba6e7344"
     },
     {
       "i": 78,
       "kind": "tape_cell",
-      "repo": "letsgo0226/global_zero_state_one_liner.sh",
+      "repo": "letsgo0226/GHP-Omega.sh",
       "validated": true,
-      "s_prefix": "TAPE[78] repo=letsgo0226/global_zero_state_one_liner.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1cc4ad14830647d1da7cea988c78df87651a8c7a7419a6"
+      "s_prefix": "TAPE[78] repo=letsgo0226/GHP-Omega.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1ad192c20a40da99ee197e3219a15c3e7b6b1bd3492f2f"
     },
     {
       "i": 79,
       "kind": "tape_cell",
-      "repo": "letsgo0226/God-s-Mirror",
+      "repo": "letsgo0226/global_zero_state_one_liner.sh",
       "validated": true,
-      "s_prefix": "TAPE[79] repo=letsgo0226/God-s-Mirror private=0 branch=main",
-      "godel_hex_prefix": "0x1ad192c20a40daad86a364f1e2fdf5993ba0d4cd4f88cd"
+      "s_prefix": "TAPE[79] repo=letsgo0226/global_zero_state_one_liner.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1cc4ad14830647e6dfb611050a54cbc112811909998cc7"
     },
     {
       "i": 80,
       "kind": "tape_cell",
-      "repo": "letsgo0226/God-s-Source-Code",
+      "repo": "letsgo0226/God-s-Mirror",
       "validated": true,
-      "s_prefix": "TAPE[80] repo=letsgo0226/God-s-Source-Code private=0 branch=main",
-      "godel_hex_prefix": "0x1b58b7dc45f6dc9a61ec91ea6ca1d746b5a5305237ddd0"
+      "s_prefix": "TAPE[80] repo=letsgo0226/God-s-Mirror private=0 branch=main",
+      "godel_hex_prefix": "0x1ad192c20a40eda94c3aeebcf4b285836fac070376597f"
     },
     {
       "i": 81,
       "kind": "tape_cell",
-      "repo": "letsgo0226/God-Source-Code",
+      "repo": "letsgo0226/God-s-Source-Code",
       "validated": true,
-      "s_prefix": "TAPE[81] repo=letsgo0226/God-Source-Code private=0 branch=main",
-      "godel_hex_prefix": "0x1b225809da38915325978f3079950326362ad31296e1aa"
+      "s_prefix": "TAPE[81] repo=letsgo0226/God-s-Source-Code private=0 branch=main",
+      "godel_hex_prefix": "0x1b58b7dc45f6dcae5d35e3e669b8a6c185bd5ee38f2204"
     },
     {
       "i": 82,
       "kind": "tape_cell",
-      "repo": "letsgo0226/God-Source-Turing-Machine",
+      "repo": "letsgo0226/God-Source-Code",
       "validated": true,
-      "s_prefix": "TAPE[82] repo=letsgo0226/God-Source-Turing-Machine private=0 branch=main",
-      "godel_hex_prefix": "0x1c3681522cb716f8deccff520ad5e43e63240e29399a50"
+      "s_prefix": "TAPE[82] repo=letsgo0226/God-Source-Code private=0 branch=main",
+      "godel_hex_prefix": "0x1b225809da389166f925f0dac073ce2c2f4ac898ebf561"
     },
     {
       "i": 83,
       "kind": "tape_cell",
-      "repo": "letsgo0226/GPT-4.0-Capsule.sh",
+      "repo": "letsgo0226/God-Source-Turing-Machine",
       "validated": true,
-      "s_prefix": "TAPE[83] repo=letsgo0226/GPT-4.0-Capsule.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1b741094223cd3b32a1c5066424a2bfcdd13a9c243e816"
+      "s_prefix": "TAPE[83] repo=letsgo0226/God-Source-Turing-Machine private=0 branch=main",
+      "godel_hex_prefix": "0x1c3681522cb7170d7c247c560088c8da499137b4a6d16b"
     },
     {
       "i": 84,
       "kind": "tape_cell",
-      "repo": "letsgo0226/GPT_RIEMANN_IDENTITY_ONE_LINER.sh",
+      "repo": "letsgo0226/GPT-4.0-Capsule.sh",
       "validated": true,
-      "s_prefix": "TAPE[84] repo=letsgo0226/GPT_RIEMANN_IDENTITY_ONE_LINER.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1d1b51868c7a0d43e8286f6804f465e829a9a2722393db"
+      "s_prefix": "TAPE[84] repo=letsgo0226/GPT-4.0-Capsule.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1b741094223cd3c73960ebb43b5e124727fbf0822c838f"
     },
     {
       "i": 85,
       "kind": "tape_cell",
-      "repo": "letsgo0226/H-S-0",
+      "repo": "letsgo0226/GPT_RIEMANN_IDENTITY_ONE_LINER.sh",
       "validated": true,
-      "s_prefix": "TAPE[85] repo=letsgo0226/H-S-0 private=0 branch=main",
-      "godel_hex_prefix": "0x1a18bdf3d4eee17965d18ffa98e16ac5fc36274f446da4"
+      "s_prefix": "TAPE[85] repo=letsgo0226/GPT_RIEMANN_IDENTITY_ONE_LINER.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1d1b51868c7a0d592cb065f874b5cbf824b1a48802b156"
     },
     {
       "i": 86,
       "kind": "tape_cell",
-      "repo": "letsgo0226/How_Is_Philosophy_Possible",
+      "repo": "letsgo0226/H-S-0",
       "validated": true,
-      "s_prefix": "TAPE[86] repo=letsgo0226/How_Is_Philosophy_Possible private=0 branch=main",
-      "godel_hex_prefix": "0x1c52b7d37ee3ce629f7f1e5543831824aad58d0b456532"
+      "s_prefix": "TAPE[86] repo=letsgo0226/H-S-0 private=0 branch=main",
+      "godel_hex_prefix": "0x1a18bdf3d4eee18c774e02632b0e1a84d0870efcd19fb7"
     },
     {
       "i": 87,
       "kind": "tape_cell",
-      "repo": "letsgo0226/HSI_SELF_CODE_2KB",
+      "repo": "letsgo0226/How_Is_Philosophy_Possible",
       "validated": true,
-      "s_prefix": "TAPE[87] repo=letsgo0226/HSI_SELF_CODE_2KB private=0 branch=main",
-      "godel_hex_prefix": "0x1b58b7dc45f6dd2640edcfce584183a2664e764b9abb3c"
+      "s_prefix": "TAPE[87] repo=letsgo0226/How_Is_Philosophy_Possible private=0 branch=main",
+      "godel_hex_prefix": "0x1c52b7d37ee3ce775173f2d63d2bafa52d2923c03e0984"
     },
     {
       "i": 88,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Leibniz-Calculemus",
+      "repo": "letsgo0226/HSI_SELF_CODE_2KB",
       "validated": true,
-      "s_prefix": "TAPE[88] repo=letsgo0226/Leibniz-Calculemus private=0 branch=main",
-      "godel_hex_prefix": "0x1b741094223cd417767358ec1fadab70539d0b81cef170"
+      "s_prefix": "TAPE[88] repo=letsgo0226/HSI_SELF_CODE_2KB private=0 branch=main",
+      "godel_hex_prefix": "0x1b58b7dc45f6dd3a3c3721ca5558531d3666a4dcf1ff70"
     },
     {
       "i": 89,
       "kind": "tape_cell",
-      "repo": "letsgo0226/LOVE_IS_BLUE_0.sh",
+      "repo": "letsgo0226/Leibniz-Calculemus",
       "validated": true,
-      "s_prefix": "TAPE[89] repo=letsgo0226/LOVE_IS_BLUE_0.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1b58b7dc45f6dd4e378073c6526f2298067ed36e4943a4"
+      "s_prefix": "TAPE[89] repo=letsgo0226/Leibniz-Calculemus private=0 branch=main",
+      "godel_hex_prefix": "0x1b741094223cd42b85b7f43a18c191ba9e855241b78ce8"
     },
     {
       "i": 90,
       "kind": "tape_cell",
-      "repo": "letsgo0226/M45-Doraemon",
+      "repo": "letsgo0226/LOVE_IS_BLUE_0.sh",
       "validated": true,
-      "s_prefix": "TAPE[90] repo=letsgo0226/M45-Doraemon private=0 branch=main",
-      "godel_hex_prefix": "0x1ad192c20a4101556eab95461aa8799e659aba03d650bc"
+      "s_prefix": "TAPE[90] repo=letsgo0226/LOVE_IS_BLUE_0.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1b58b7dc45f6f0a9a687dfe3808821919debf03ad35612"
     },
     {
       "i": 91,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Merry_Christmas.sh",
+      "repo": "letsgo0226/M45-Doraemon",
       "validated": true,
-      "s_prefix": "TAPE[91] repo=letsgo0226/Merry_Christmas.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1b741094223ce7ae5f7303115d1c8ffd7a7222eaf6c4e0"
+      "s_prefix": "TAPE[91] repo=letsgo0226/M45-Doraemon private=0 branch=main",
+      "godel_hex_prefix": "0x1ad192c20a41016907357c05e40512f925d072fddcaa5a"
     },
     {
       "i": 92,
       "kind": "tape_cell",
-      "repo": "letsgo0226/META_OMEGA_SELF_EVOLUTION_STATE_20260613",
+      "repo": "letsgo0226/Merry_Christmas.sh",
       "validated": true,
-      "s_prefix": "TAPE[92] repo=letsgo0226/META_OMEGA_SELF_EVOLUTION_STATE_20260613 private=0 branch=main",
-      "godel_hex_prefix": "0x1de977fda3a0938f6c28955786986777bfa3e9d02a1b49"
+      "s_prefix": "TAPE[92] repo=letsgo0226/Merry_Christmas.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1b741094223ce7c26eb79e5f56307647c55a69aadf6059"
     },
     {
       "i": 93,
       "kind": "tape_cell",
-      "repo": "letsgo0226/META_OMEGA_SELF_EVOLUTION_STATE_20260613_4T2",
+      "repo": "letsgo0226/META_OMEGA_SELF_EVOLUTION_STATE_20260613",
       "validated": true,
-      "s_prefix": "TAPE[93] repo=letsgo0226/META_OMEGA_SELF_EVOLUTION_STATE_20260613_4T2 private=0 branch=main",
-      "godel_hex_prefix": "0x1e61d1ce2dea5a43783de9fb922e0eb9e6717183be461d"
+      "s_prefix": "TAPE[93] repo=letsgo0226/META_OMEGA_SELF_EVOLUTION_STATE_20260613 private=0 branch=main",
+      "godel_hex_prefix": "0x1de977fda3a093a54751ce15d7c1d36c61525b3713ecbb"
     },
     {
       "i": 94,
       "kind": "tape_cell",
-      "repo": "letsgo0226/MPOC-Omega",
+      "repo": "letsgo0226/META_OMEGA_SELF_EVOLUTION_STATE_20260613_4T2",
       "validated": true,
-      "s_prefix": "TAPE[94] repo=letsgo0226/MPOC-Omega private=0 branch=main",
-      "godel_hex_prefix": "0x1a9c3fa67d9f457998294590d8d8558604e1d55f5ba096"
+      "s_prefix": "TAPE[94] repo=letsgo0226/META_OMEGA_SELF_EVOLUTION_STATE_20260613_4T2 private=0 branch=main",
+      "godel_hex_prefix": "0x1e61d1ce2dea5a59ab574216b11e3959d93ba542479c5d"
     },
     {
       "i": 95,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Music_Solution_0.sh",
+      "repo": "letsgo0226/MPOC-Omega",
       "validated": true,
-      "s_prefix": "TAPE[95] repo=letsgo0226/Music_Solution_0.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1b8f84a4b65f24e69b21f5b98aad954fccb9512883cbf4"
+      "s_prefix": "TAPE[95] repo=letsgo0226/MPOC-Omega private=0 branch=main",
+      "godel_hex_prefix": "0x1a9c3fa67d9f458d09bc942034ed68a5731bac7166d1c6"
     },
     {
       "i": 96,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Music_Turing_Machine.sh",
+      "repo": "letsgo0226/Music_Solution_0.sh",
       "validated": true,
-      "s_prefix": "TAPE[96] repo=letsgo0226/Music_Turing_Machine.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1bfe6882beb6ff47ba4333b0f49ec5077c6f0ec2fe098f"
+      "s_prefix": "TAPE[96] repo=letsgo0226/Music_Solution_0.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1b8f84a4b65f24fabe75d5a2d1ba8f8061ec802f2c5008"
     },
     {
       "i": 97,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Notes",
+      "repo": "letsgo0226/Music_Turing_Machine.sh",
       "validated": true,
-      "s_prefix": "TAPE[97] repo=letsgo0226/Notes private=0 branch=main",
-      "godel_hex_prefix": "0x1a18bdf3d4eef4c416b94fc67c1738d6ca108be51e16c8"
+      "s_prefix": "TAPE[97] repo=letsgo0226/Music_Turing_Machine.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1bfe6882beb6ff5c2e9d87b2931322742c10463e3d46f0"
     },
     {
       "i": 98,
       "kind": "tape_cell",
-      "repo": "letsgo0226/OMEGA-LIMIT-QUANTUM-RIEMANN-FREE-FIELD",
+      "repo": "letsgo0226/Notes",
       "validated": true,
-      "s_prefix": "TAPE[98] repo=letsgo0226/OMEGA-LIMIT-QUANTUM-RIEMANN-FREE-FIELD private=0 branch=main",
-      "godel_hex_prefix": "0x1dadfe52ff4ef6d5ec711b26065e2c7c6475433de5fa1b"
+      "s_prefix": "TAPE[98] repo=letsgo0226/Notes private=0 branch=main",
+      "godel_hex_prefix": "0x1a18bdf3d4eef4d72835c22f0e43e8959e617392ab48db"
     },
     {
       "i": 99,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Omega-v3.0",
+      "repo": "letsgo0226/OMEGA-LIMIT-QUANTUM-RIEMANN-FREE-FIELD",
       "validated": true,
-      "s_prefix": "TAPE[99] repo=letsgo0226/Omega-v3.0 private=0 branch=main",
-      "godel_hex_prefix": "0x1a9c3fa67d9f45dad009ce5da541b5232c0308b9939686"
+      "s_prefix": "TAPE[99] repo=letsgo0226/OMEGA-LIMIT-QUANTUM-RIEMANN-FREE-FIELD private=0 branch=main",
+      "godel_hex_prefix": "0x1dadfe52ff4ef6eb9c253beea580b43ef9379b328e85ce"
     },
     {
       "i": 100,
       "kind": "tape_cell",
-      "repo": "letsgo0226/OMEGA_Book_TM.sh",
+      "repo": "letsgo0226/Omega-v3.0",
       "validated": true,
-      "s_prefix": "TAPE[100] repo=letsgo0226/OMEGA_Book_TM.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1b58b7dc45f6502c06b44f64c8b0bf618302e56e30582a"
+      "s_prefix": "TAPE[100] repo=letsgo0226/Omega-v3.0 private=0 branch=main",
+      "godel_hex_prefix": "0x1ab6dbe6241c47a9481849e5b37a3d7859c9589283636d"
     },
     {
       "i": 101,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Omega_Bubble.sh",
+      "repo": "letsgo0226/OMEGA_Book_TM.sh",
       "validated": true,
-      "s_prefix": "TAPE[101] repo=letsgo0226/Omega_Bubble.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1b3d7a61e4123dee2c6f4212c1e005064db44a3972c0d2"
+      "s_prefix": "TAPE[101] repo=letsgo0226/OMEGA_Book_TM.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1b58b7dc45f6502c1a9bb154d4a1e50b5401fe83ac3392"
     },
     {
       "i": 102,
       "kind": "tape_cell",
-      "repo": "letsgo0226/OMEGA_Convergent_TM.sh",
+      "repo": "letsgo0226/Omega_Bubble.sh",
       "validated": true,
-      "s_prefix": "TAPE[102] repo=letsgo0226/OMEGA_Convergent_TM.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1bfe6882beb65a8323631176ef52691e5a78638bab7433"
+      "s_prefix": "TAPE[102] repo=letsgo0226/Omega_Bubble.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1b3d7a61e4123dee4042d0746c26e3d153ad6a2ef915e5"
     },
     {
       "i": 103,
       "kind": "tape_cell",
-      "repo": "letsgo0226/omega_entropy_one_bit.sh",
+      "repo": "letsgo0226/OMEGA_Convergent_TM.sh",
       "validated": true,
-      "s_prefix": "TAPE[103] repo=letsgo0226/omega_entropy_one_bit.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1c3681522cb685ee98b5c9ab44481014ca67ffa3d91143"
+      "s_prefix": "TAPE[103] repo=letsgo0226/OMEGA_Convergent_TM.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1bfe6882beb65a8337c30bd09748e6fde79ae2446df0f3"
     },
     {
       "i": 104,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Omega_Eternal.py",
+      "repo": "letsgo0226/omega_entropy_one_bit.sh",
       "validated": true,
-      "s_prefix": "TAPE[104] repo=letsgo0226/Omega_Eternal.py private=0 branch=main",
-      "godel_hex_prefix": "0x1b58b7dc45f6502c5651d724f8755608c6ff49c41fc5cd"
+      "s_prefix": "TAPE[104] repo=letsgo0226/omega_entropy_one_bit.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1c3681522cb685eead3e985999e822e69484507c8bcbc0"
     },
     {
       "i": 105,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Omega_Godel_Exact.sh-20261211",
+      "repo": "letsgo0226/Omega_Eternal.py",
       "validated": true,
-      "s_prefix": "TAPE[105] repo=letsgo0226/Omega_Godel_Exact.sh-20261211 private=0 branch=main",
-      "godel_hex_prefix": "0x1cc4ad148305c888f9dc85969f325401195f3f440de268"
+      "s_prefix": "TAPE[105] repo=letsgo0226/Omega_Eternal.py private=0 branch=main",
+      "godel_hex_prefix": "0x1b58b7dc45f6502c6a39391504667bb297fe62d99ba136"
     },
     {
       "i": 106,
       "kind": "tape_cell",
-      "repo": "letsgo0226/OMEGA_H0.sh",
+      "repo": "letsgo0226/Omega_Godel_Exact.sh-20261211",
       "validated": true,
-      "s_prefix": "TAPE[106] repo=letsgo0226/OMEGA_H0.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1ad192c20a4063f1667e7f7accb25ea7017512508c963b"
+      "s_prefix": "TAPE[106] repo=letsgo0226/Omega_Godel_Exact.sh-20261211 private=0 branch=main",
+      "godel_hex_prefix": "0x1cc4ad148305c8890eccce742e21410053d232dd0411ac"
     },
     {
       "i": 107,
       "kind": "tape_cell",
-      "repo": "letsgo0226/OMEGA_Predeploy.sh",
+      "repo": "letsgo0226/OMEGA_H0.sh",
       "validated": true,
-      "s_prefix": "TAPE[107] repo=letsgo0226/OMEGA_Predeploy.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1b8f84a4b65e82c33b589ef7037674dd0d76c82b31834b"
+      "s_prefix": "TAPE[107] repo=letsgo0226/OMEGA_H0.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1ad192c20a4063f17a03845caa9dcfcf3402ba6175b378"
     },
     {
       "i": 108,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Omega_Riemann_Superposition",
+      "repo": "letsgo0226/OMEGA_Predeploy.sh",
       "validated": true,
-      "s_prefix": "TAPE[108] repo=letsgo0226/Omega_Riemann_Superposition private=0 branch=main",
-      "godel_hex_prefix": "0x1c8b7995ddb481d114b2e5b104458ba1f923d938a5ebb7"
+      "s_prefix": "TAPE[108] repo=letsgo0226/OMEGA_Predeploy.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1b8f84a4b65e82c34f67e392516f88c357c1b071f16be6"
     },
     {
       "i": 109,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Open_University_TM.sh",
+      "repo": "letsgo0226/Omega_Riemann_Superposition",
       "validated": true,
-      "s_prefix": "TAPE[109] repo=letsgo0226/Open_University_TM.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1be285fcc1f4661d946e7b6f17f7e258dd8c4e4ab22b4c"
+      "s_prefix": "TAPE[109] repo=letsgo0226/Omega_Riemann_Superposition private=0 branch=main",
+      "godel_hex_prefix": "0x1c8b7995ddb481d129798c7a59c02de21126af22f19954"
     },
     {
       "i": 110,
       "kind": "tape_cell",
-      "repo": "letsgo0226/perfect_fixed_point_tm.sh",
+      "repo": "letsgo0226/Open_University_TM.sh",
       "validated": true,
-      "s_prefix": "TAPE[110] repo=letsgo0226/perfect_fixed_point_tm.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1c52b7d37ee33c88fb6b4d7edd53d6f78dd2b6dbd34701"
+      "s_prefix": "TAPE[110] repo=letsgo0226/Open_University_TM.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1be285fcc1f466313dbfb11429b01ab13e96078dd7e032"
     },
     {
       "i": 111,
       "kind": "tape_cell",
-      "repo": "letsgo0226/PLEIADES",
+      "repo": "letsgo0226/perfect_fixed_point_tm.sh",
       "validated": true,
-      "s_prefix": "TAPE[111] repo=letsgo0226/PLEIADES private=0 branch=main",
-      "godel_hex_prefix": "0x1a81bde895099f74586993819796b5bbd970e811a74ac3"
+      "s_prefix": "TAPE[111] repo=letsgo0226/perfect_fixed_point_tm.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1c52b7d37ee33c891008a4fbe14989dc29b924055eb438"
     },
     {
       "i": 112,
       "kind": "tape_cell",
-      "repo": "letsgo0226/PLEIADES_2x2x2_XOR_PHI_GENERATOR_FUNCTION",
+      "repo": "letsgo0226/PLEIADES",
       "validated": true,
-      "s_prefix": "TAPE[112] repo=letsgo0226/PLEIADES_2x2x2_XOR_PHI_GENERATOR_FUNCTION private=0 branch=main",
-      "godel_hex_prefix": "0x1e2568d716e4c7558a6f759249d018536fcdda836a262c"
+      "s_prefix": "TAPE[112] repo=letsgo0226/PLEIADES private=0 branch=main",
+      "godel_hex_prefix": "0x1a81bde895099f746bb47db0de364510bfbda227d2e88d"
     },
     {
       "i": 113,
       "kind": "tape_cell",
-      "repo": "letsgo0226/PLEIADES_COSMIC_LOVE_OMEGA_ERGODIC_SELF_ORBIT_ATTRACTOR",
+      "repo": "letsgo0226/PLEIADES_2x2x2_XOR_PHI_GENERATOR_FUNCTION",
       "validated": true,
-      "s_prefix": "TAPE[113] repo=letsgo0226/PLEIADES_COSMIC_LOVE_OMEGA_ERGODIC_SELF_ORBIT_ATTRACTOR private=0 branch=main",
-      "godel_hex_prefix": "0x1fd657331d16f763f1449463b09de7f562b17cdd8875dc"
+      "s_prefix": "TAPE[113] repo=letsgo0226/PLEIADES_2x2x2_XOR_PHI_GENERATOR_FUNCTION private=0 branch=main",
+      "godel_hex_prefix": "0x1e2568d716e4c755a06079f440df92e8d0642aa34276e7"
     },
     {
       "i": 114,
       "kind": "tape_cell",
-      "repo": "letsgo0226/PLEIADES_COSMIC_LOVE_OMEGA_SELF_ENCODING_ATTRACTOR",
+      "repo": "letsgo0226/PLEIADES_COSMIC_LOVE_OMEGA_ERGODIC_SELF_ORBIT_ATTRACTOR",
       "validated": true,
-      "s_prefix": "TAPE[114] repo=letsgo0226/PLEIADES_COSMIC_LOVE_OMEGA_SELF_ENCODING_ATTRACTOR private=0 branch=main",
-      "godel_hex_prefix": "0x1f3900bc90a28a02adcf6c9de69caeb996b21df3fac15e"
+      "s_prefix": "TAPE[114] repo=letsgo0226/PLEIADES_COSMIC_LOVE_OMEGA_ERGODIC_SELF_ORBIT_ATTRACTOR private=0 branch=main",
+      "godel_hex_prefix": "0x1fd657331d16f7640870b338bc41d9c647acc1b08a6bc0"
     },
     {
       "i": 115,
       "kind": "tape_cell",
-      "repo": "letsgo0226/PLEIADES_RH_IDEA_FORM",
+      "repo": "letsgo0226/PLEIADES_COSMIC_LOVE_OMEGA_SELF_ENCODING_ATTRACTOR",
       "validated": true,
-      "s_prefix": "TAPE[115] repo=letsgo0226/PLEIADES_RH_IDEA_FORM private=0 branch=main",
-      "godel_hex_prefix": "0x1be285fcc1f46631a33a1a6b1a8fb0793848ce62cf587d"
+      "s_prefix": "TAPE[115] repo=letsgo0226/PLEIADES_COSMIC_LOVE_OMEGA_SELF_ENCODING_ATTRACTOR private=0 branch=main",
+      "godel_hex_prefix": "0x1f3900bc90a28a02c4890749da069668747233dd0fba4b"
     },
     {
       "i": 116,
       "kind": "tape_cell",
-      "repo": "letsgo0226/PLEIADES_SHA256_QUANTUM_RH_IDEA_FORM",
+      "repo": "letsgo0226/PLEIADES_RH_IDEA_FORM",
       "validated": true,
-      "s_prefix": "TAPE[116] repo=letsgo0226/PLEIADES_SHA256_QUANTUM_RH_IDEA_FORM private=0 branch=main",
-      "godel_hex_prefix": "0x1d906de51a3413fbbebdf089ee2a0eca9404dcb6bb51b7"
+      "s_prefix": "TAPE[116] repo=letsgo0226/PLEIADES_RH_IDEA_FORM private=0 branch=main",
+      "godel_hex_prefix": "0x1be285fcc1f46631b785c916178934d46a395c8d673d59"
     },
     {
       "i": 117,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Pleiadian_Blue_Stars",
+      "repo": "letsgo0226/PLEIADES_SHA256_QUANTUM_RH_IDEA_FORM",
       "validated": true,
-      "s_prefix": "TAPE[117] repo=letsgo0226/Pleiadian_Blue_Stars private=0 branch=main",
-      "godel_hex_prefix": "0x1bc6bf3d846ff63b9041368a89f8c06f2cfcedca34ed47"
+      "s_prefix": "TAPE[117] repo=letsgo0226/PLEIADES_SHA256_QUANTUM_RH_IDEA_FORM private=0 branch=main",
+      "godel_hex_prefix": "0x1d906de51a3413fbd44285fb3eb6c7548a236bd1ea80b6"
     },
     {
       "i": 118,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Prime_Factor_Godel_TM_2KB.sh",
+      "repo": "letsgo0226/Pleiadian_Blue_Stars",
       "validated": true,
-      "s_prefix": "TAPE[118] repo=letsgo0226/Prime_Factor_Godel_TM_2KB.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1ca8050f73923667d6107625a436d0680e1096080dd580"
+      "s_prefix": "TAPE[118] repo=letsgo0226/Pleiadian_Blue_Stars private=0 branch=main",
+      "godel_hex_prefix": "0x1bc6bf3d846ff63ba478adbe5329147657c2b62c6a9c74"
     },
     {
       "i": 119,
       "kind": "tape_cell",
-      "repo": "letsgo0226/PRIME_INDEX_HOLOGRAM_TM.sh",
+      "repo": "letsgo0226/Prime_Factor_Godel_TM_2KB.sh",
       "validated": true,
-      "s_prefix": "TAPE[119] repo=letsgo0226/PRIME_INDEX_HOLOGRAM_TM.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1c6f0a8b52621fc63ea85444e4f8182209f579df0bd80f"
+      "s_prefix": "TAPE[119] repo=letsgo0226/Prime_Factor_Godel_TM_2KB.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1ca8050f73923667eaebe395c306ed4a662b6ec843cecb"
     },
     {
       "i": 120,
       "kind": "tape_cell",
-      "repo": "letsgo0226/PRINCIPLE",
+      "repo": "letsgo0226/PRIME_INDEX_HOLOGRAM_TM.sh",
       "validated": true,
-      "s_prefix": "TAPE[120] repo=letsgo0226/PRINCIPLE private=0 branch=main",
-      "godel_hex_prefix": "0x1a9c3fa67d9ea9272af7168aff5d30acc851293b8259d6"
+      "s_prefix": "TAPE[120] repo=letsgo0226/PRIME_INDEX_HOLOGRAM_TM.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1c6f0a8b52621fda4b0d8221d6d36ae6883673de5cb73e"
     },
     {
       "i": 121,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Program",
+      "repo": "letsgo0226/PRINCIPLE",
       "validated": true,
-      "s_prefix": "TAPE[121] repo=letsgo0226/Program private=0 branch=main",
-      "godel_hex_prefix": "0x1a675692030698eec7d6d6215c6930c6463186cca40e7d"
+      "s_prefix": "TAPE[121] repo=letsgo0226/PRINCIPLE private=0 branch=main",
+      "godel_hex_prefix": "0x1a9c3fa67d9ea9273e554ba475435f910384300bc4233e"
     },
     {
       "i": 122,
       "kind": "tape_cell",
-      "repo": "letsgo0226/PROGRAM_SCHWARZSCHILD_STIRLING_RIEMANN_TRANSDUCER_20260615",
+      "repo": "letsgo0226/Program",
       "validated": true,
-      "s_prefix": "TAPE[122] repo=letsgo0226/PROGRAM_SCHWARZSCHILD_STIRLING_RIEMANN_TRANSDUCER_20260615 private=0 branch=main",
-      "godel_hex_prefix": "0x203639db925ec6c38c2466f34244d508a758271002c2ff"
+      "s_prefix": "TAPE[122] repo=letsgo0226/Program private=0 branch=main",
+      "godel_hex_prefix": "0x1a675692030698eedb0e889e263eea6191333f2a71de77"
     },
     {
       "i": 123,
       "kind": "tape_cell",
-      "repo": "letsgo0226/PUTM_Omega.sh-20261211",
+      "repo": "letsgo0226/PROGRAM_SCHWARZSCHILD_STIRLING_RIEMANN_TRANSDUCER_20260615",
       "validated": true,
-      "s_prefix": "TAPE[123] repo=letsgo0226/PUTM_Omega.sh-20261211 private=0 branch=main",
-      "godel_hex_prefix": "0x1bfe6882beb65aac2077b3d3d431a1d746dd513aec6bb5"
+      "s_prefix": "TAPE[123] repo=letsgo0226/PROGRAM_SCHWARZSCHILD_STIRLING_RIEMANN_TRANSDUCER_20260615 private=0 branch=main",
+      "godel_hex_prefix": "0x203639db925ec6c3a3964fc055a9aaa67866dd88477c9d"
     },
     {
       "i": 124,
       "kind": "tape_cell",
-      "repo": "letsgo0226/QED.sh",
+      "repo": "letsgo0226/PUTM_Omega.sh-20261211",
       "validated": true,
-      "s_prefix": "TAPE[124] repo=letsgo0226/QED.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1a4d09887a8c0ce21f5e8f08b1392473b3832cb9542a41"
+      "s_prefix": "TAPE[124] repo=letsgo0226/PUTM_Omega.sh-20261211 private=0 branch=main",
+      "godel_hex_prefix": "0x1bfe6882beb65aac34d7ae2d7c281fb6d3ffcff3aee875"
     },
     {
       "i": 125,
       "kind": "tape_cell",
-      "repo": "letsgo0226/QED_ESF_RUBIK_HS0_SELF_COMPUTING_RUNTIME.sh",
+      "repo": "letsgo0226/QED.sh",
       "validated": true,
-      "s_prefix": "TAPE[125] repo=letsgo0226/QED_ESF_RUBIK_HS0_SELF_COMPUTING_RUNTIME.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1e61d1ce2de9a7df724a2c1b4104dec23391b1c80d37c1"
+      "s_prefix": "TAPE[125] repo=letsgo0226/QED.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1a4d09887a8c0ce232831cf78c33e350221651f1e96500"
     },
     {
       "i": 126,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Real_God_Turing_Machine.sh",
+      "repo": "letsgo0226/QED_ESF_RUBIK_HS0_SELF_COMPUTING_RUNTIME.sh",
       "validated": true,
-      "s_prefix": "TAPE[126] repo=letsgo0226/Real_God_Turing_Machine.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1c6f0a8b52621fdac7393f1cdcad5e738b4469669a8b18"
+      "s_prefix": "TAPE[126] repo=letsgo0226/QED_ESF_RUBIK_HS0_SELF_COMPUTING_RUNTIME.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1e61d1ce2de9a7df8867287700646f5c397e8f1e7558f6"
     },
     {
       "i": 127,
       "kind": "tape_cell",
-      "repo": "letsgo0226/RIEMANN-FREE-FIELD---MASTER-SELF-CONTINUATION-SHEET-ENGINE",
+      "repo": "letsgo0226/Real_God_Turing_Machine.sh",
       "validated": true,
-      "s_prefix": "TAPE[127] repo=letsgo0226/RIEMANN-FREE-FIELD---MASTER-SELF-CONTINUATION-SHEET-ENGINE private=0 branch=main",
-      "godel_hex_prefix": "0x203639db925ec6c4015df2f4a33d011dbca1b7695a6316"
+      "s_prefix": "TAPE[127] repo=letsgo0226/Real_God_Turing_Machine.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1c6f0a8b52621fdadbeb33f15da7070b0bc6bcfd4f83bc"
     },
     {
       "i": 128,
       "kind": "tape_cell",
-      "repo": "letsgo0226/riemann-li-singularity-observer",
+      "repo": "letsgo0226/RIEMANN-FREE-FIELD---MASTER-SELF-CONTINUATION-SHEET-ENGINE",
       "validated": true,
-      "s_prefix": "TAPE[128] repo=letsgo0226/riemann-li-singularity-observer private=0 branch=main",
-      "godel_hex_prefix": "0x1cfe53335920574a72592f82054ea90ffb3e6118c8fa60"
+      "s_prefix": "TAPE[128] repo=letsgo0226/RIEMANN-FREE-FIELD---MASTER-SELF-CONTINUATION-SHEET-ENGINE private=0 branch=main",
+      "godel_hex_prefix": "0x203639db925ec6c418cfdbc1b6a1d6bb8db06de19f1cb4"
     },
     {
       "i": 129,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Riemann-Qubit-Solution_s",
+      "repo": "letsgo0226/riemann-li-singularity-observer",
       "validated": true,
-      "s_prefix": "TAPE[129] repo=letsgo0226/Riemann-Qubit-Solution_s private=0 branch=main",
-      "godel_hex_prefix": "0x1c3681522cb686184e999bc9316e4a3753ec37cee3de64"
+      "s_prefix": "TAPE[129] repo=letsgo0226/riemann-li-singularity-observer private=0 branch=main",
+      "godel_hex_prefix": "0x1cfe53335920574a87736de1983902d82125750be4aef8"
     },
     {
       "i": 130,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Riemann-Superposition",
+      "repo": "letsgo0226/Riemann-Qubit-Solution_s",
       "validated": true,
-      "s_prefix": "TAPE[130] repo=letsgo0226/Riemann-Superposition private=0 branch=main",
-      "godel_hex_prefix": "0x1be285fcc1f46659fdb4646416abd9cb83937912d16172"
+      "s_prefix": "TAPE[130] repo=letsgo0226/Riemann-Qubit-Solution_s private=0 branch=main",
+      "godel_hex_prefix": "0x1c3681522cb6862c3321d4ac248085731f5a89bc08871e"
     },
     {
       "i": 131,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Riemann_Hypothesis",
+      "repo": "letsgo0226/Riemann-Superposition",
       "validated": true,
-      "s_prefix": "TAPE[131] repo=letsgo0226/Riemann_Hypothesis private=0 branch=main",
-      "godel_hex_prefix": "0x1b8f84a4b65e82ff2cf8a30f04c6ec090f4ee396ab9be1"
+      "s_prefix": "TAPE[131] repo=letsgo0226/Riemann-Superposition private=0 branch=main",
+      "godel_hex_prefix": "0x1be285fcc1f4665a1200130f13a55e26b584073d69464e"
     },
     {
       "i": 132,
       "kind": "tape_cell",
-      "repo": "letsgo0226/RIEMANN_LOG_PRODUCT_HOLOGRAM_TM.sh",
+      "repo": "letsgo0226/Riemann_Hypothesis",
       "validated": true,
-      "s_prefix": "TAPE[132] repo=letsgo0226/RIEMANN_LOG_PRODUCT_HOLOGRAM_TM.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1d55a544eb18f71f66f25c9cd04458ad31d518d7f2346b"
+      "s_prefix": "TAPE[132] repo=letsgo0226/Riemann_Hypothesis private=0 branch=main",
+      "godel_hex_prefix": "0x1b8f84a4b65e82ff4107e7aa52bfffef5999cbdd6b847c"
     },
     {
       "i": 133,
       "kind": "tape_cell",
-      "repo": "letsgo0226/RIEMANN_MACHINE.sh",
+      "repo": "letsgo0226/RIEMANN_LOG_PRODUCT_HOLOGRAM_TM.sh",
       "validated": true,
-      "s_prefix": "TAPE[133] repo=letsgo0226/RIEMANN_MACHINE.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1b8f84a4b65e82ff55172c45a0b913d5a3e4b4242b6d18"
+      "s_prefix": "TAPE[133] repo=letsgo0226/RIEMANN_LOG_PRODUCT_HOLOGRAM_TM.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1d55a544eb18f71f7c4c291b574489d4a7e01be20a2968"
     },
     {
       "i": 134,
       "kind": "tape_cell",
-      "repo": "letsgo0226/RIEMANN_SCHWARZSCHILD_META_OMEGA_ABSOLUTE_FIXED_POINT_KERNEL_20260615",
+      "repo": "letsgo0226/RIEMANN_MACHINE.sh",
       "validated": true,
-      "s_prefix": "TAPE[134] repo=letsgo0226/RIEMANN_SCHWARZSCHILD_META_OMEGA_ABSOLUTE_FIXED_POINT_KERNEL_20260615 private=0 branch=main",
-      "godel_hex_prefix": "0x219f8eeb23628e068aa519a8b66ef15ddc7a5aaf287278"
+      "s_prefix": "TAPE[134] repo=letsgo0226/RIEMANN_MACHINE.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1b8f84a4b65e82ff692670e0eeb227bbee2f9c6aeb55b3"
     },
     {
       "i": 135,
       "kind": "tape_cell",
-      "repo": "letsgo0226/RIEMANN_SCHWARZSCHILD_META_OMEGA_MACHINE_STATE_20260615",
+      "repo": "letsgo0226/RIEMANN_SCHWARZSCHILD_META_OMEGA_ABSOLUTE_FIXED_POINT_KERNEL_20260615",
       "validated": true,
-      "s_prefix": "TAPE[135] repo=letsgo0226/RIEMANN_SCHWARZSCHILD_META_OMEGA_MACHINE_STATE_20260615 private=0 branch=main",
-      "godel_hex_prefix": "0x1fd657331d16f792a632b9cf27115102ed28362d7c14e2"
+      "s_prefix": "TAPE[135] repo=letsgo0226/RIEMANN_SCHWARZSCHILD_META_OMEGA_ABSOLUTE_FIXED_POINT_KERNEL_20260615 private=0 branch=main",
+      "godel_hex_prefix": "0x219f8eeb23628e06a31e002a6c148caa8abd8e0013dfd0"
     },
     {
       "i": 136,
       "kind": "tape_cell",
-      "repo": "letsgo0226/RIEMANN_SCHWARZSCHILD_META_OMEGA_MACHINE_STATE_20260615_4T2",
+      "repo": "letsgo0226/RIEMANN_SCHWARZSCHILD_META_OMEGA_MACHINE_STATE_20260615",
       "validated": true,
-      "s_prefix": "TAPE[136] repo=letsgo0226/RIEMANN_SCHWARZSCHILD_META_OMEGA_MACHINE_STATE_20260615_4T2 private=0 branch=main",
-      "godel_hex_prefix": "0x205670156df125a24eba06c8101ab18dba2387ddc21562"
+      "s_prefix": "TAPE[136] repo=letsgo0226/RIEMANN_SCHWARZSCHILD_META_OMEGA_MACHINE_STATE_20260615 private=0 branch=main",
+      "godel_hex_prefix": "0x1fd657331d16f792bd5ed8a432b542d3d2237b007e0ac5"
     },
     {
       "i": 137,
       "kind": "tape_cell",
-      "repo": "letsgo0226/RiemannMachine_v0_1.sh",
+      "repo": "letsgo0226/RIEMANN_SCHWARZSCHILD_META_OMEGA_MACHINE_STATE_20260615_4T2",
       "validated": true,
-      "s_prefix": "TAPE[137] repo=letsgo0226/RiemannMachine_v0_1.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1bfe6882beb65ac0e651f13c127ff6c22b088399359c18"
+      "s_prefix": "TAPE[137] repo=letsgo0226/RIEMANN_SCHWARZSCHILD_META_OMEGA_MACHINE_STATE_20260615_4T2 private=0 branch=main",
+      "godel_hex_prefix": "0x205670156df125a26643617df092ec0129034d0c7f13ba"
     },
     {
       "i": 138,
       "kind": "tape_cell",
-      "repo": "letsgo0226/s",
+      "repo": "letsgo0226/RiemannMachine_v0_1.sh",
       "validated": true,
-      "s_prefix": "TAPE[138] repo=letsgo0226/s private=0 branch=main",
-      "godel_hex_prefix": "0x19cb0f4afb0cf845df9bdb1e12d8b30c407e5072d87bd5"
+      "s_prefix": "TAPE[138] repo=letsgo0226/RiemannMachine_v0_1.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1bfe6882beb65ac0fab1eb95ba7674a1b82b0251f818d9"
     },
     {
       "i": 139,
       "kind": "tape_cell",
-      "repo": "letsgo0226/s.sh",
+      "repo": "letsgo0226/s",
       "validated": true,
-      "s_prefix": "TAPE[139] repo=letsgo0226/s.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1a18bdf3d4ee5b50ba0311570e64a26374ce336d00db4a"
+      "s_prefix": "TAPE[139] repo=letsgo0226/s private=0 branch=main",
+      "godel_hex_prefix": "0x19cb0f4afb0cf845f261ced2c7c625d7b5ff3c053dd609"
     },
     {
       "i": 140,
       "kind": "tape_cell",
-      "repo": "letsgo0226/S_0",
+      "repo": "letsgo0226/s.sh",
       "validated": true,
-      "s_prefix": "TAPE[140] repo=letsgo0226/S_0 private=0 branch=main",
-      "godel_hex_prefix": "0x19febf34a04e0d55cac253d3b7cb0374c8eac39e8dea45"
+      "s_prefix": "TAPE[140] repo=letsgo0226/s.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1a18bdf3d4ee5b63208d16278b82ce783db3ae622c782f"
     },
     {
       "i": 141,
       "kind": "tape_cell",
-      "repo": "letsgo0226/schumann-machine",
+      "repo": "letsgo0226/S_0",
       "validated": true,
-      "s_prefix": "TAPE[141] repo=letsgo0226/schumann-machine private=0 branch=main",
-      "godel_hex_prefix": "0x1b58b7dc45f6507c07c0f944c8fd22f69462b8c9094463"
+      "s_prefix": "TAPE[141] repo=letsgo0226/S_0 private=0 branch=main",
+      "godel_hex_prefix": "0x19febf34a04e0d55ddade635c9d706134822268903a193"
     },
     {
       "i": 142,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Self-Encoding-Recursive-Analytic-Quantum-Field",
+      "repo": "letsgo0226/schumann-machine",
       "validated": true,
-      "s_prefix": "TAPE[142] repo=letsgo0226/Self-Encoding-Recursive-Analytic-Quantum-Field private=0 branch=main",
-      "godel_hex_prefix": "0x1ebd52876fafbcee9ab326fbd72ad64ef093e9eb907e1c"
+      "s_prefix": "TAPE[142] repo=letsgo0226/schumann-machine private=0 branch=main",
+      "godel_hex_prefix": "0x1b58b7dc45f6507c1ba85b34d4ee48a06561d1de851fcb"
     },
     {
       "i": 143,
       "kind": "tape_cell",
-      "repo": "letsgo0226/SIRIUS-M45-LMN-TRF-DIMENSIONAL-LIMIT-ENGINE",
+      "repo": "letsgo0226/Self-Encoding-Recursive-Analytic-Quantum-Field",
       "validated": true,
-      "s_prefix": "TAPE[143] repo=letsgo0226/SIRIUS-M45-LMN-TRF-DIMENSIONAL-LIMIT-ENGINE private=0 branch=main",
-      "godel_hex_prefix": "0x1e61d1ce2de9a80bac42e39a002612ce0d4c5e984fa1d7"
+      "s_prefix": "TAPE[143] repo=letsgo0226/Self-Encoding-Recursive-Analytic-Quantum-Field private=0 branch=main",
+      "godel_hex_prefix": "0x1ebd52876fafbceeb112bcb9bbd81f78d5f139a680b844"
     },
     {
       "i": 144,
       "kind": "tape_cell",
-      "repo": "letsgo0226/SIRIUS-M45_AUTO-STRUCT-Field",
+      "repo": "letsgo0226/SIRIUS-M45-LMN-TRF-DIMENSIONAL-LIMIT-ENGINE",
       "validated": true,
-      "s_prefix": "TAPE[144] repo=letsgo0226/SIRIUS-M45_AUTO-STRUCT-Field private=0 branch=main",
-      "godel_hex_prefix": "0x1ca8050f739236a6537d5911f5bd5a8e067ffde9c3bbef"
+      "s_prefix": "TAPE[144] repo=letsgo0226/SIRIUS-M45-LMN-TRF-DIMENSIONAL-LIMIT-ENGINE private=0 branch=main",
+      "godel_hex_prefix": "0x1e61d1ce2de9a80bc25fdff5bf85a36813393beeb7c30c"
     },
     {
       "i": 145,
       "kind": "tape_cell",
-      "repo": "letsgo0226/SOLUTION.sh",
+      "repo": "letsgo0226/SIRIUS-M45_AUTO-STRUCT-Field",
       "validated": true,
-      "s_prefix": "TAPE[145] repo=letsgo0226/SOLUTION.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1ad192c20a40643fb5211598143952e9cfbe4e27bcdf75"
+      "s_prefix": "TAPE[145] repo=letsgo0226/SIRIUS-M45_AUTO-STRUCT-Field private=0 branch=main",
+      "godel_hex_prefix": "0x1ca8050f739236a66858c682148d77705e9ad6a9f9b53a"
     },
     {
       "i": 146,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Solution_0.sh",
+      "repo": "letsgo0226/SOLUTION.sh",
       "validated": true,
-      "s_prefix": "TAPE[146] repo=letsgo0226/Solution_0.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1b0750b92116ef48ac772f550082ffbeea6290710d8151"
+      "s_prefix": "TAPE[146] repo=letsgo0226/SOLUTION.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1ad192c20a40643fc8a61a79f224c412024bf638a5fcb2"
     },
     {
       "i": 147,
       "kind": "tape_cell",
-      "repo": "letsgo0226/solution_0_ac_motor.sh",
+      "repo": "letsgo0226/Solution_0.sh",
       "validated": true,
-      "s_prefix": "TAPE[147] repo=letsgo0226/solution_0_ac_motor.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1bfe6882beb65ad55aac453db0f4542edaa9bb1474d979"
+      "s_prefix": "TAPE[147] repo=letsgo0226/Solution_0.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1b0750b92116ef48c02351c5a70c25b4de7d865fc081b1"
     },
     {
       "i": 148,
       "kind": "tape_cell",
-      "repo": "letsgo0226/solution_0_genesis.sh",
+      "repo": "letsgo0226/solution_0_ac_motor.sh",
       "validated": true,
-      "s_prefix": "TAPE[148] repo=letsgo0226/solution_0_genesis.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1be285fcc1f4666f000c3363f4f5dc323596a32a0d48f1"
+      "s_prefix": "TAPE[148] repo=letsgo0226/solution_0_ac_motor.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1bfe6882beb65ad56f0c3f9758ead20e67cc39cd37563a"
     },
     {
       "i": 149,
       "kind": "tape_cell",
-      "repo": "letsgo0226/solution_0_perma.sh",
+      "repo": "letsgo0226/solution_0_genesis.sh",
       "validated": true,
-      "s_prefix": "TAPE[149] repo=letsgo0226/solution_0_perma.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1bab14295b14e19704b76e7a8e5821f162d02e2826b835"
+      "s_prefix": "TAPE[149] repo=letsgo0226/solution_0_genesis.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1be285fcc1f4666f1457e20ef1ef608d67873154a52dcc"
     },
     {
       "i": 150,
       "kind": "tape_cell",
-      "repo": "letsgo0226/solution_0_reality.sh",
+      "repo": "letsgo0226/solution_0_perma.sh",
       "validated": true,
-      "s_prefix": "TAPE[150] repo=letsgo0226/solution_0_reality.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1be285fcc1f46682bda917b403a798e5c890ea97cae2b3"
+      "s_prefix": "TAPE[150] repo=letsgo0226/solution_0_perma.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1bab14295b14e1aa86f0af648b2cb4507359c3b699f828"
     },
     {
       "i": 151,
       "kind": "tape_cell",
-      "repo": "letsgo0226/solution_0_uptm.sh",
+      "repo": "letsgo0226/solution_0_reality.sh",
       "validated": true,
-      "s_prefix": "TAPE[151] repo=letsgo0226/solution_0_uptm.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1b8f84a4b65e832773a062e192e0e06a39b541a3fca408"
+      "s_prefix": "TAPE[151] repo=letsgo0226/solution_0_reality.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1be285fcc1f46682d1f4c65f00a11d40fa8178c262c78e"
     },
     {
       "i": 152,
       "kind": "tape_cell",
-      "repo": "letsgo0226/solution_atgc_self_2KB",
+      "repo": "letsgo0226/solution_0_uptm.sh",
       "validated": true,
-      "s_prefix": "TAPE[152] repo=letsgo0226/solution_atgc_self_2KB private=0 branch=main",
-      "godel_hex_prefix": "0x1bfe6882beb65ae96926b57f07983c3dc89e78f3e7a717"
+      "s_prefix": "TAPE[152] repo=letsgo0226/solution_0_uptm.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1b8f84a4b65e832787afa77ce0d9f450840029eabc8ca4"
     },
     {
       "i": 153,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Solution_s",
+      "repo": "letsgo0226/solution_atgc_self_2KB",
       "validated": true,
-      "s_prefix": "TAPE[153] repo=letsgo0226/Solution_s private=0 branch=main",
-      "godel_hex_prefix": "0x1ab6dbe6241c480b1b856d26fac445ae7c5c5aa54bb2e7"
+      "s_prefix": "TAPE[153] repo=letsgo0226/solution_atgc_self_2KB private=0 branch=main",
+      "godel_hex_prefix": "0x1bfe6882beb65ae97d86afd8af8eba1d55c0f7acaa23d7"
     },
     {
       "i": 154,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Solution_s.sh",
+      "repo": "letsgo0226/Solution_s",
       "validated": true,
-      "s_prefix": "TAPE[154] repo=letsgo0226/Solution_s.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1b0750b92116ef5c44ed7d8ae31fcfbd113d89355ae0e8"
+      "s_prefix": "TAPE[154] repo=letsgo0226/Solution_s private=0 branch=main",
+      "godel_hex_prefix": "0x1ab6dbe6241c480b2ef700758a205ac19bca947c5dbe18"
     },
     {
       "i": 155,
       "kind": "tape_cell",
-      "repo": "letsgo0226/SOLUTION_S_EQ_S_2KB",
+      "repo": "letsgo0226/Solution_s.sh",
       "validated": true,
-      "s_prefix": "TAPE[155] repo=letsgo0226/SOLUTION_S_EQ_S_2KB private=0 branch=main",
-      "godel_hex_prefix": "0x1bab14295b14e1aaeba152c4198ff5336643c3a1bb42bd"
+      "s_prefix": "TAPE[155] repo=letsgo0226/Solution_s.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1b0750b92116ef5c58999ffb89a8f5b305587f240de148"
     },
     {
       "i": 156,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Solutions",
+      "repo": "letsgo0226/SOLUTION_S_EQ_S_2KB",
       "validated": true,
-      "s_prefix": "TAPE[156] repo=letsgo0226/Solutions private=0 branch=main",
-      "godel_hex_prefix": "0x1a9c3fa67d9ea961f3e640d1d70183647630d7532ea5d5"
+      "s_prefix": "TAPE[156] repo=letsgo0226/SOLUTION_S_EQ_S_2KB private=0 branch=main",
+      "godel_hex_prefix": "0x1bab14295b14e1aaffc4a6a402d7022d96d8f6d0c1eb41"
     },
     {
       "i": 157,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Spaceship-Core",
+      "repo": "letsgo0226/Solutions",
       "validated": true,
-      "s_prefix": "TAPE[157] repo=letsgo0226/Spaceship-Core private=0 branch=main",
-      "godel_hex_prefix": "0x1b225809da38064bdc71d6c1b391fce08c7bf96c7555ea"
+      "s_prefix": "TAPE[157] repo=letsgo0226/Solutions private=0 branch=main",
+      "godel_hex_prefix": "0x1a9c3fa67d9ea962074475eb4ce7b248b163de23706f3d"
     },
     {
       "i": 158,
       "kind": "tape_cell",
-      "repo": "letsgo0226/The-Immanent-Self-Calculated-One-Liner",
+      "repo": "letsgo0226/Spaceship-Core",
       "validated": true,
-      "s_prefix": "TAPE[158] repo=letsgo0226/The-Immanent-Self-Calculated-One-Liner private=0 branch=main",
-      "godel_hex_prefix": "0x1dcbac51524d96af0b25e71022d53f4b1a7d685763a125"
+      "s_prefix": "TAPE[158] repo=letsgo0226/Spaceship-Core private=0 branch=main",
+      "godel_hex_prefix": "0x1b225809da38064bf031a554cac1abfc768b0a5117094b"
     },
     {
       "i": 159,
       "kind": "tape_cell",
-      "repo": "letsgo0226/The-Ouroboros-Quine",
+      "repo": "letsgo0226/The-Immanent-Self-Calculated-One-Liner",
       "validated": true,
-      "s_prefix": "TAPE[159] repo=letsgo0226/The-Ouroboros-Quine private=0 branch=main",
-      "godel_hex_prefix": "0x1bab14295b14e1ab3c2ea243beac291c2898905dd5e4cd"
+      "s_prefix": "TAPE[159] repo=letsgo0226/The-Immanent-Self-Calculated-One-Liner private=0 branch=main",
+      "godel_hex_prefix": "0x1dcbac51524d96af20d59b30eb7461d2dd122aaf5849b1"
     },
     {
       "i": 160,
       "kind": "tape_cell",
-      "repo": "letsgo0226/The-Quantum-Engine-",
+      "repo": "letsgo0226/The-Ouroboros-Quine",
       "validated": true,
-      "s_prefix": "TAPE[160] repo=letsgo0226/The-Quantum-Engine- private=0 branch=main",
+      "s_prefix": "TAPE[160] repo=letsgo0226/The-Ouroboros-Quine private=0 branch=main",
       "godel_hex_prefix": "0x1bab14295b14e1bebe67e32dbb80bb7b392225ec4924c0"
     },
     {
       "i": 161,
       "kind": "tape_cell",
-      "repo": "letsgo0226/The-Symmetry-of-Love",
+      "repo": "letsgo0226/The-Quantum-Engine-",
       "validated": true,
-      "s_prefix": "TAPE[161] repo=letsgo0226/The-Symmetry-of-Love private=0 branch=main",
-      "godel_hex_prefix": "0x1bc6bf3d846ff6a0915dc244b26c903ddf2110746b1d11"
+      "s_prefix": "TAPE[161] repo=letsgo0226/The-Quantum-Engine- private=0 branch=main",
+      "godel_hex_prefix": "0x1bab14295b14e1bed28b370da4c7c87569b7591b4fcd44"
     },
     {
       "i": 162,
       "kind": "tape_cell",
-      "repo": "letsgo0226/The-Ultimate-Sirius-M45-One-Liner",
+      "repo": "letsgo0226/The-Symmetry-of-Love",
       "validated": true,
-      "s_prefix": "TAPE[162] repo=letsgo0226/The-Ultimate-Sirius-M45-One-Liner private=0 branch=main",
-      "godel_hex_prefix": "0x1d386cd81305f16e461f1e8ed7016124906ed16cac5ccc"
+      "s_prefix": "TAPE[162] repo=letsgo0226/The-Symmetry-of-Love private=0 branch=main",
+      "godel_hex_prefix": "0x1bc6bf3d846ff6a0a59539787b9ce44509e6d8d6a0cc3e"
     },
     {
       "i": 163,
       "kind": "tape_cell",
-      "repo": "letsgo0226/The_Mirror_Of_God",
+      "repo": "letsgo0226/The-Ultimate-Sirius-M45-One-Liner",
       "validated": true,
-      "s_prefix": "TAPE[163] repo=letsgo0226/The_Mirror_Of_God private=0 branch=main",
-      "godel_hex_prefix": "0x1b741094223c46f4ca48837df7e81a4d1667d95ec63320"
+      "s_prefix": "TAPE[163] repo=letsgo0226/The-Ultimate-Sirius-M45-One-Liner private=0 branch=main",
+      "godel_hex_prefix": "0x1d386cd81305f16e5b63a6856771228aa069d96ec23bea"
     },
     {
       "i": 164,
       "kind": "tape_cell",
-      "repo": "letsgo0226/The_Ontological_Mirror_of_God",
+      "repo": "letsgo0226/The_Mirror_Of_God",
       "validated": true,
-      "s_prefix": "TAPE[164] repo=letsgo0226/The_Ontological_Mirror_of_God private=0 branch=main",
-      "godel_hex_prefix": "0x1cc4ad148305c90704432344036af05bef539705f865ee"
+      "s_prefix": "TAPE[164] repo=letsgo0226/The_Mirror_Of_God private=0 branch=main",
+      "godel_hex_prefix": "0x1b741094223c46f4de43cccff3e5311c9137f18d578a64"
     },
     {
       "i": 165,
       "kind": "tape_cell",
-      "repo": "letsgo0226/The_Quantum_Engine",
+      "repo": "letsgo0226/The_Ontological_Mirror_of_God",
       "validated": true,
-      "s_prefix": "TAPE[165] repo=letsgo0226/The_Quantum_Engine private=0 branch=main",
-      "godel_hex_prefix": "0x1b8f84a4b65e833be731553811d22a33f81411c5a4ca8a"
+      "s_prefix": "TAPE[165] repo=letsgo0226/The_Ontological_Mirror_of_God private=0 branch=main",
+      "godel_hex_prefix": "0x1cc4ad148305c90719336c219259dd5b29c68a9eee9532"
     },
     {
       "i": 166,
       "kind": "tape_cell",
-      "repo": "letsgo0226/TIME_PERSISTENT_SELF_COMPLETING_META_OMEGA_20260614_4T2",
+      "repo": "letsgo0226/The_Quantum_Engine",
       "validated": true,
-      "s_prefix": "TAPE[166] repo=letsgo0226/TIME_PERSISTENT_SELF_COMPLETING_META_OMEGA_20260614_4T2 private=0 branch=main",
-      "godel_hex_prefix": "0x1fd657331d16f7d8873fb44641768af572e3c27f6597a2"
+      "s_prefix": "TAPE[166] repo=letsgo0226/The_Quantum_Engine private=0 branch=main",
+      "godel_hex_prefix": "0x1b8f84a4b65e833bfb4099d35fcb3e1a425efa0c64b325"
     },
     {
       "i": 167,
       "kind": "tape_cell",
-      "repo": "letsgo0226/TM-000",
+      "repo": "letsgo0226/TIME_PERSISTENT_SELF_COMPLETING_META_OMEGA_20260614_4T2",
       "validated": true,
-      "s_prefix": "TAPE[167] repo=letsgo0226/TM-000 private=0 branch=main",
-      "godel_hex_prefix": "0x1a4d09887a8c0d2f37962bfc990fce35061e139a53c28f"
+      "s_prefix": "TAPE[167] repo=letsgo0226/TIME_PERSISTENT_SELF_COMPLETING_META_OMEGA_20260614_4T2 private=0 branch=main",
+      "godel_hex_prefix": "0x1fd657331d16f7d89e6bd31b4d1a7cc657df0752678d86"
     },
     {
       "i": 168,
       "kind": "tape_cell",
-      "repo": "letsgo0226/TOE_20260707",
+      "repo": "letsgo0226/TM-000",
       "validated": true,
-      "s_prefix": "TAPE[168] repo=letsgo0226/TOE_20260707 private=0 branch=main",
-      "godel_hex_prefix": "0x1aec6454cc4aa4cb87e4b5aefdf58df0ffba8b06d36f50"
+      "s_prefix": "TAPE[168] repo=letsgo0226/TM-000 private=0 branch=main",
+      "godel_hex_prefix": "0x1a4d09887a8c0d2f4abab9eb740a8d1174b138d2e8fd4f"
     },
     {
       "i": 169,
       "kind": "tape_cell",
-      "repo": "letsgo0226/TOE_20260724",
+      "repo": "letsgo0226/TOE_20260707",
       "validated": true,
-      "s_prefix": "TAPE[169] repo=letsgo0226/TOE_20260724 private=0 branch=main",
+      "s_prefix": "TAPE[169] repo=letsgo0226/TOE_20260707 private=0 branch=main",
       "godel_hex_prefix": "0x1aec6454cc4aa4cb9b7d3f95bdbeea8a5a7ac0bfcd75aa"
     },
     {
       "i": 170,
       "kind": "tape_cell",
-      "repo": "letsgo0226/TOE_Theorem_20260707",
+      "repo": "letsgo0226/TOE_20260724",
       "validated": true,
-      "s_prefix": "TAPE[170] repo=letsgo0226/TOE_Theorem_20260707 private=0 branch=main",
-      "godel_hex_prefix": "0x1bc6bf3d846ff6b4c8d4f60de2c09768a4e972aa1a49a9"
+      "s_prefix": "TAPE[170] repo=letsgo0226/TOE_20260724 private=0 branch=main",
+      "godel_hex_prefix": "0x1aec6454cc4aa4de9742d71f88d09f1a44aecbf2039c7a"
     },
     {
       "i": 171,
       "kind": "tape_cell",
-      "repo": "letsgo0226/TOWEL_TABLEAU_QED.sh",
+      "repo": "letsgo0226/TOE_Theorem_20260707",
       "validated": true,
-      "s_prefix": "TAPE[171] repo=letsgo0226/TOWEL_TABLEAU_QED.sh private=0 branch=main",
+      "s_prefix": "TAPE[171] repo=letsgo0226/TOE_Theorem_20260707 private=0 branch=main",
       "godel_hex_prefix": "0x1bc6bf3d846ff6b4dd0c6d41abf0eb6fcfaf3b0c4ff8d6"
     },
     {
       "i": 172,
       "kind": "tape_cell",
-      "repo": "letsgo0226/TRF-v100.0.0-Omega",
+      "repo": "letsgo0226/TOWEL_TABLEAU_QED.sh",
       "validated": true,
-      "s_prefix": "TAPE[172] repo=letsgo0226/TRF-v100.0.0-Omega private=0 branch=main",
-      "godel_hex_prefix": "0x1b8f84a4b65e834fce57674f6ef3e8b1ae6687f80d94cb"
+      "s_prefix": "TAPE[172] repo=letsgo0226/TOWEL_TABLEAU_QED.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1bc6bf3d846ff6b4f143e47575213f76fa75036e85a802"
     },
     {
       "i": 173,
       "kind": "tape_cell",
-      "repo": "letsgo0226/TRF_AI_STARSHIP_NASHON_COMPUTATIONAL_DYNAMICS",
+      "repo": "letsgo0226/TRF-v100.0.0-Omega",
       "validated": true,
-      "s_prefix": "TAPE[173] repo=letsgo0226/TRF_AI_STARSHIP_NASHON_COMPUTATIONAL_DYNAMICS private=0 branch=main",
-      "godel_hex_prefix": "0x1e9eb3d39c13a9888a684f521f9bdcc9d42435728d4fcb"
+      "s_prefix": "TAPE[173] repo=letsgo0226/TRF-v100.0.0-Omega private=0 branch=main",
+      "godel_hex_prefix": "0x1b8f84a4b65e834fe266abeabcecfc97f8b1703ecd7d67"
     },
     {
       "i": 174,
       "kind": "tape_cell",
-      "repo": "letsgo0226/TRF_COSMIC_LOVE_AI_STARSHIP_OMEGA_INFINITY",
+      "repo": "letsgo0226/TRF_AI_STARSHIP_NASHON_COMPUTATIONAL_DYNAMICS",
       "validated": true,
-      "s_prefix": "TAPE[174] repo=letsgo0226/TRF_COSMIC_LOVE_AI_STARSHIP_OMEGA_INFINITY private=0 branch=main",
-      "godel_hex_prefix": "0x1e438e3fedfbaca1b9f1f650cb8a98af3c5b7baea520ab"
+      "s_prefix": "TAPE[174] repo=letsgo0226/TRF_AI_STARSHIP_NASHON_COMPUTATIONAL_DYNAMICS private=0 branch=main",
+      "godel_hex_prefix": "0x1e9eb3d39c13a988a0b19bc392d5ebe49eb6f2707f97ab"
     },
     {
       "i": 175,
       "kind": "tape_cell",
-      "repo": "letsgo0226/TRF_OMEGA_E0_ENGINE",
+      "repo": "letsgo0226/TRF_COSMIC_LOVE_AI_STARSHIP_OMEGA_INFINITY",
       "validated": true,
-      "s_prefix": "TAPE[175] repo=letsgo0226/TRF_OMEGA_E0_ENGINE private=0 branch=main",
-      "godel_hex_prefix": "0x1bab14295b14e1d35a8fba567a380388f1d4880d199bec"
+      "s_prefix": "TAPE[175] repo=letsgo0226/TRF_COSMIC_LOVE_AI_STARSHIP_OMEGA_INFINITY private=0 branch=main",
+      "godel_hex_prefix": "0x1e438e3fedfbaca1cff8ebb7249122bf3252621e9d49b7"
     },
     {
       "i": 176,
       "kind": "tape_cell",
-      "repo": "letsgo0226/TRF_OMEGA_INFINITY_EVOLUTION_ENGINE",
+      "repo": "letsgo0226/TRF_OMEGA_E0_ENGINE",
       "validated": true,
-      "s_prefix": "TAPE[176] repo=letsgo0226/TRF_OMEGA_INFINITY_EVOLUTION_ENGINE private=0 branch=main",
-      "godel_hex_prefix": "0x1d72faea3004106cee6bad67b6138a40cf4792e20e547f"
+      "s_prefix": "TAPE[176] repo=letsgo0226/TRF_OMEGA_E0_ENGINE private=0 branch=main",
+      "godel_hex_prefix": "0x1bab14295b14e1d36eb30e36637f10832269bb3c204470"
     },
     {
       "i": 177,
       "kind": "tape_cell",
-      "repo": "letsgo0226/TRF_PLEIADES_GRH_AC_MOTOR_E0",
+      "repo": "letsgo0226/TRF_OMEGA_INFINITY_EVOLUTION_ENGINE",
       "validated": true,
-      "s_prefix": "TAPE[177] repo=letsgo0226/TRF_PLEIADES_GRH_AC_MOTOR_E0 private=0 branch=main",
-      "godel_hex_prefix": "0x1ca8050f739236e562ea3a0f1ef4aee467ab530cf37368"
+      "s_prefix": "TAPE[177] repo=letsgo0226/TRF_OMEGA_INFINITY_EVOLUTION_ENGINE private=0 branch=main",
+      "godel_hex_prefix": "0x1d72faea3004106d03dad3b2bb9abb996cc8a0ef306170"
     },
     {
       "i": 178,
       "kind": "tape_cell",
-      "repo": "letsgo0226/TRF_PLEIADES_JSON_ABELIAN_RIEMANN_ZERO_ERGODIC_ZERO_ENTROPY_ENGINE",
+      "repo": "letsgo0226/TRF_PLEIADES_GRH_AC_MOTOR_E0",
       "validated": true,
-      "s_prefix": "TAPE[178] repo=letsgo0226/TRF_PLEIADES_JSON_ABELIAN_RIEMANN_ZERO_ERGODIC_ZERO_ENTROPY_ENGINE private=0 branch=main",
-      "godel_hex_prefix": "0x213b78ad7580fd784fb0da9ae8a3be6d34bcf694d9f8cc"
+      "s_prefix": "TAPE[178] repo=letsgo0226/TRF_PLEIADES_GRH_AC_MOTOR_E0 private=0 branch=main",
+      "godel_hex_prefix": "0x1ca8050f739236e577c5a77f3dc4cbc6bfc62bcd296cb3"
     },
     {
       "i": 179,
       "kind": "tape_cell",
-      "repo": "letsgo0226/TRF_PLEIADES_OMEGA_B64_MIRROR_FIXED_POINT_SYSTEM_SEED_NODE",
+      "repo": "letsgo0226/TRF_PLEIADES_JSON_ABELIAN_RIEMANN_ZERO_ERGODIC_ZERO_ENTROPY_ENGINE",
       "validated": true,
-      "s_prefix": "TAPE[179] repo=letsgo0226/TRF_PLEIADES_OMEGA_B64_MIRROR_FIXED_POINT_SYSTEM_SEED_NODE private=0 branch=main",
-      "godel_hex_prefix": "0x203639db925ec739df0751f1232aed83bd990e0adb8ddd"
+      "s_prefix": "TAPE[179] repo=letsgo0226/TRF_PLEIADES_JSON_ABELIAN_RIEMANN_ZERO_ERGODIC_ZERO_ENTROPY_ENGINE private=0 branch=main",
+      "godel_hex_prefix": "0x213b78ad7580fd7867e0e84b3447da2ea7486e6954ffc9"
     },
     {
       "i": 180,
       "kind": "tape_cell",
-      "repo": "letsgo0226/TRF_PLEIADES_OMEGA_ERGODIC_SELF_DISCOVERY_ENGINE",
+      "repo": "letsgo0226/TRF_PLEIADES_OMEGA_B64_MIRROR_FIXED_POINT_SYSTEM_SEED_NODE",
       "validated": true,
-      "s_prefix": "TAPE[180] repo=letsgo0226/TRF_PLEIADES_OMEGA_ERGODIC_SELF_DISCOVERY_ENGINE private=0 branch=main",
-      "godel_hex_prefix": "0x1efaebe9d1168c72939d2267b45fba02b126c09a1365bc"
+      "s_prefix": "TAPE[180] repo=letsgo0226/TRF_PLEIADES_OMEGA_B64_MIRROR_FIXED_POINT_SYSTEM_SEED_NODE private=0 branch=main",
+      "godel_hex_prefix": "0x203639db925ec7509560d89becd9de6643d9d28d6f5f34"
     },
     {
       "i": 181,
       "kind": "tape_cell",
-      "repo": "letsgo0226/TRF_PLEIADES_OMEGA_ERGODIC_SELF_DISCOVERY_FIXED_POINT_ENGINE",
+      "repo": "letsgo0226/TRF_PLEIADES_OMEGA_ERGODIC_SELF_DISCOVERY_ENGINE",
       "validated": true,
-      "s_prefix": "TAPE[181] repo=letsgo0226/TRF_PLEIADES_OMEGA_ERGODIC_SELF_DISCOVERY_FIXED_POINT_ENGINE private=0 branch=main",
-      "godel_hex_prefix": "0x2076c685835f173e157d13be93a831aad1166f004886b8"
+      "s_prefix": "TAPE[181] repo=letsgo0226/TRF_PLEIADES_OMEGA_ERGODIC_SELF_DISCOVERY_ENGINE private=0 branch=main",
+      "godel_hex_prefix": "0x1efaebe9d1168c72aa298db0aa94426c3378b051c93b48"
     },
     {
       "i": 182,
       "kind": "tape_cell",
-      "repo": "letsgo0226/TRF_PLEIADES_OMEGA_ERGODIC_SELF_DISCOVERY_HASH_CHAIN",
+      "repo": "letsgo0226/TRF_PLEIADES_OMEGA_ERGODIC_SELF_DISCOVERY_FIXED_POINT_ENGINE",
       "validated": true,
-      "s_prefix": "TAPE[182] repo=letsgo0226/TRF_PLEIADES_OMEGA_ERGODIC_SELF_DISCOVERY_HASH_CHAIN private=0 branch=main",
-      "godel_hex_prefix": "0x1f7791f70a80605a01b1ac96f5bf923291982ef64590d8"
+      "s_prefix": "TAPE[182] repo=letsgo0226/TRF_PLEIADES_OMEGA_ERGODIC_SELF_DISCOVERY_FIXED_POINT_ENGINE private=0 branch=main",
+      "godel_hex_prefix": "0x2076c685835f173e2d1df7cf2a00e458b36513f434420f"
     },
     {
       "i": 183,
       "kind": "tape_cell",
-      "repo": "letsgo0226/TRF_PLEIADES_OMEGA_SELFGEN_FIXED_POINT_ATTRACTOR",
+      "repo": "letsgo0226/TRF_PLEIADES_OMEGA_ERGODIC_SELF_DISCOVERY_HASH_CHAIN",
       "validated": true,
-      "s_prefix": "TAPE[183] repo=letsgo0226/TRF_PLEIADES_OMEGA_SELFGEN_FIXED_POINT_ATTRACTOR private=0 branch=main",
-      "godel_hex_prefix": "0x1efaebe9d1168c72d742644296fd533f381c8fc134e660"
+      "s_prefix": "TAPE[183] repo=letsgo0226/TRF_PLEIADES_OMEGA_ERGODIC_SELF_DISCOVERY_HASH_CHAIN private=0 branch=main",
+      "godel_hex_prefix": "0x1f7791f70a80605a1898d131dbbc411ab4c2a2cb429ccb"
     },
     {
       "i": 184,
       "kind": "tape_cell",
-      "repo": "letsgo0226/TRF_PLEIADES_OMEGA_SELFGEN_FIXED_POINT_SYSTEM_SEED_ENGINE",
+      "repo": "letsgo0226/TRF_PLEIADES_OMEGA_SELFGEN_FIXED_POINT_ATTRACTOR",
       "validated": true,
-      "s_prefix": "TAPE[184] repo=letsgo0226/TRF_PLEIADES_OMEGA_SELFGEN_FIXED_POINT_SYSTEM_SEED_ENGINE private=0 branch=main",
-      "godel_hex_prefix": "0x201623b7da84430de5433897a2ca6a7314ffacc1c08528"
+      "s_prefix": "TAPE[184] repo=letsgo0226/TRF_PLEIADES_OMEGA_SELFGEN_FIXED_POINT_ATTRACTOR private=0 branch=main",
+      "godel_hex_prefix": "0x1efaebe9d1168c72edcecf8b8d31dba8ba6e7f78eabbec"
     },
     {
       "i": 185,
       "kind": "tape_cell",
-      "repo": "letsgo0226/TRF_PLEIADES_ULTIMATES",
+      "repo": "letsgo0226/TRF_PLEIADES_OMEGA_SELFGEN_FIXED_POINT_SYSTEM_SEED_ENGINE",
       "validated": true,
-      "s_prefix": "TAPE[185] repo=letsgo0226/TRF_PLEIADES_ULTIMATES private=0 branch=main",
-      "godel_hex_prefix": "0x1bfe6882beb65b270355a090dad8ce227ee99b8fecd57b"
+      "s_prefix": "TAPE[185] repo=letsgo0226/TRF_PLEIADES_OMEGA_SELFGEN_FIXED_POINT_SYSTEM_SEED_ENGINE private=0 branch=main",
+      "godel_hex_prefix": "0x201623b7da84430dfc9dc6d6775aafcb8d95cd19ad51fa"
     },
     {
       "i": 186,
       "kind": "tape_cell",
-      "repo": "letsgo0226/TRF_READING_ALL_JSON_SELFGEN_META_ENTROPY_ENGINE",
+      "repo": "letsgo0226/TRF_PLEIADES_ULTIMATES",
       "validated": true,
-      "s_prefix": "TAPE[186] repo=letsgo0226/TRF_READING_ALL_JSON_SELFGEN_META_ENTROPY_ENGINE private=0 branch=main",
-      "godel_hex_prefix": "0x1efaebe9d1168c731ae7a61d799aec7bbf125ee8566704"
+      "s_prefix": "TAPE[186] repo=letsgo0226/TRF_PLEIADES_ULTIMATES private=0 branch=main",
+      "godel_hex_prefix": "0x1bfe6882beb65b2717b59aea82cf4c020c0c1a48af523b"
     },
     {
       "i": 187,
       "kind": "tape_cell",
-      "repo": "letsgo0226/TRF_READING_META_ENTROPY_B64_MIRROR_FIXED_POINT_ENGINE",
+      "repo": "letsgo0226/TRF_READING_ALL_JSON_SELFGEN_META_ENTROPY_ENGINE",
       "validated": true,
-      "s_prefix": "TAPE[187] repo=letsgo0226/TRF_READING_META_ENTROPY_B64_MIRROR_FIXED_POINT_ENGINE private=0 branch=main",
-      "godel_hex_prefix": "0x1fb6a0928a8c6b9b8978429a1233ce63b4aa8c6fe7596a"
+      "s_prefix": "TAPE[187] repo=letsgo0226/TRF_READING_ALL_JSON_SELFGEN_META_ENTROPY_ENGINE private=0 branch=main",
+      "godel_hex_prefix": "0x1efaebe9d1168c73317411666fcf74e541644ea00c3c90"
     },
     {
       "i": 188,
       "kind": "tape_cell",
-      "repo": "letsgo0226/TRF_SCHWARZSCHILD_DEVIATION_OMEGA_E0_ENGINE",
+      "repo": "letsgo0226/TRF_READING_META_ENTROPY_B64_MIRROR_FIXED_POINT_ENGINE",
       "validated": true,
-      "s_prefix": "TAPE[188] repo=letsgo0226/TRF_SCHWARZSCHILD_DEVIATION_OMEGA_E0_ENGINE private=0 branch=main",
-      "godel_hex_prefix": "0x1e61d1ce2de9a864e73931d138c4904ff61580427da0e0"
+      "s_prefix": "TAPE[188] repo=letsgo0226/TRF_READING_META_ENTROPY_B64_MIRROR_FIXED_POINT_ENGINE private=0 branch=main",
+      "godel_hex_prefix": "0x1fb6a0928a8c6b9ba08d4c6552975ca657037857023473"
     },
     {
       "i": 189,
       "kind": "tape_cell",
-      "repo": "letsgo0226/TRF_SELF_GODEL_RIEMANN_SINGULAR_GRH_THETA_ABELIAN_SYSTEM",
+      "repo": "letsgo0226/TRF_SCHWARZSCHILD_DEVIATION_OMEGA_E0_ENGINE",
       "validated": true,
-      "s_prefix": "TAPE[189] repo=letsgo0226/TRF_SELF_GODEL_RIEMANN_SINGULAR_GRH_THETA_ABELIAN_SYSTEM private=0 branch=main",
-      "godel_hex_prefix": "0x1ff62d8a50340eff5aad527f4a5173b9b6381662fd87b8"
+      "s_prefix": "TAPE[189] repo=letsgo0226/TRF_SCHWARZSCHILD_DEVIATION_OMEGA_E0_ENGINE private=0 branch=main",
+      "godel_hex_prefix": "0x1e61d1ce2de9a864fd562e2cf82420e9fc025d98e5c215"
     },
     {
       "i": 190,
       "kind": "tape_cell",
-      "repo": "letsgo0226/TRF_ZETA_GRH_UNIVERSAL_ENCODABLE_ZERO_ENTROPY_ENGINE",
+      "repo": "letsgo0226/TRF_SELF_GODEL_RIEMANN_SINGULAR_GRH_THETA_ABELIAN_SYSTEM",
       "validated": true,
-      "s_prefix": "TAPE[190] repo=letsgo0226/TRF_ZETA_GRH_UNIVERSAL_ENCODABLE_ZERO_ENTROPY_ENGINE private=0 branch=main",
-      "godel_hex_prefix": "0x1f7791f70a806070d1ef22e20c71cb6d98e1901e5478a3"
+      "s_prefix": "TAPE[190] repo=letsgo0226/TRF_SELF_GODEL_RIEMANN_SINGULAR_GRH_THETA_ABELIAN_SYSTEM private=0 branch=main",
+      "godel_hex_prefix": "0x1ff62d8a50340f15e3ddeec0f46a8859e7762d794da28a"
     },
     {
       "i": 191,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Turing_Machine.sh",
+      "repo": "letsgo0226/TRF_ZETA_GRH_UNIVERSAL_ENCODABLE_ZERO_ENTROPY_ENGINE",
       "validated": true,
-      "s_prefix": "TAPE[191] repo=letsgo0226/Turing_Machine.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1b741094223c4730d01fc2c3eb299f8d01807d415d5700"
+      "s_prefix": "TAPE[191] repo=letsgo0226/TRF_ZETA_GRH_UNIVERSAL_ENCODABLE_ZERO_ENTROPY_ENGINE private=0 branch=main",
+      "godel_hex_prefix": "0x1f7791f70a806070e8d6477cf26e7a55bc0c03f3518497"
     },
     {
       "i": 192,
       "kind": "tape_cell",
-      "repo": "letsgo0226/UHEF_LOG_TM.sh",
+      "repo": "letsgo0226/Turing_Machine.sh",
       "validated": true,
-      "s_prefix": "TAPE[192] repo=letsgo0226/UHEF_LOG_TM.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1b225809da38069ac7ec548b5b1ebd6cdeb07b0ea123e7"
+      "s_prefix": "TAPE[192] repo=letsgo0226/Turing_Machine.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1b741094223c4730e41b0c15e726b65c7c50956feeae44"
     },
     {
       "i": 193,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Universal-Physical-Meta-Turing-Machine",
+      "repo": "letsgo0226/UHEF_LOG_TM.sh",
       "validated": true,
-      "s_prefix": "TAPE[193] repo=letsgo0226/Universal-Physical-Meta-Turing-Machine private=0 branch=main",
-      "godel_hex_prefix": "0x1dcbac51524d9705b446b611d6c03bcdaaf205d2112762"
+      "s_prefix": "TAPE[193] repo=letsgo0226/UHEF_LOG_TM.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1b225809da38069adbac231e724e6c88c8bf8bf342d747"
     },
     {
       "i": 194,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Universal-System-Photonization-Omega",
+      "repo": "letsgo0226/Universal-Physical-Meta-Turing-Machine",
       "validated": true,
-      "s_prefix": "TAPE[194] repo=letsgo0226/Universal-System-Photonization-Omega private=0 branch=main",
-      "godel_hex_prefix": "0x1d906de51a3414a86484fbb6373ab1b74d3510d34e5fe0"
+      "s_prefix": "TAPE[194] repo=letsgo0226/Universal-Physical-Meta-Turing-Machine private=0 branch=main",
+      "godel_hex_prefix": "0x1dcbac51524d9705c9f66a329f5f5e556d86c82a05cfee"
     },
     {
       "i": 195,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Universal_God-s_Mirror",
+      "repo": "letsgo0226/Universal-System-Photonization-Omega",
       "validated": true,
-      "s_prefix": "TAPE[195] repo=letsgo0226/Universal_God-s_Mirror private=0 branch=main",
-      "godel_hex_prefix": "0x1bfe6882beb65b3b77aff492794d2b8f2e8ad30b2c12dc"
+      "s_prefix": "TAPE[195] repo=letsgo0226/Universal-System-Photonization-Omega private=0 branch=main",
+      "godel_hex_prefix": "0x1d906de51a3414a87a09912787c76a4143539fee7d8ede"
     },
     {
       "i": 196,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Universal_God_Turing_Machine",
+      "repo": "letsgo0226/Universal_God-s_Mirror",
       "validated": true,
-      "s_prefix": "TAPE[196] repo=letsgo0226/Universal_God_Turing_Machine private=0 branch=main",
-      "godel_hex_prefix": "0x1ca8050f7392370f2ea087bcddfe9076f577ac391c01d9"
+      "s_prefix": "TAPE[196] repo=letsgo0226/Universal_God-s_Mirror private=0 branch=main",
+      "godel_hex_prefix": "0x1bfe6882beb65b3b8c0feeec2143a96ebbad51c3ee8f9c"
     },
     {
       "i": 197,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Universal_Oracle",
+      "repo": "letsgo0226/Universal_God_Turing_Machine",
       "validated": true,
-      "s_prefix": "TAPE[197] repo=letsgo0226/Universal_Oracle private=0 branch=main",
-      "godel_hex_prefix": "0x1b58b7dc45f650e0679bded1021612578ad63820a4bddc"
+      "s_prefix": "TAPE[197] repo=letsgo0226/Universal_God_Turing_Machine private=0 branch=main",
+      "godel_hex_prefix": "0x1ca8050f7392370f437bf52cfccead594d9284f951fb24"
     },
     {
       "i": 198,
       "kind": "tape_cell",
-      "repo": "letsgo0226/UNIVERSAL_SELF_PRODUCT_SINGULARITY_TM.sh",
+      "repo": "letsgo0226/Universal_Oracle",
       "validated": true,
-      "s_prefix": "TAPE[198] repo=letsgo0226/UNIVERSAL_SELF_PRODUCT_SINGULARITY_TM.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1e076175a1438481c3fcc5e068156221493dfd06bdacd9"
+      "s_prefix": "TAPE[198] repo=letsgo0226/Universal_Oracle private=0 branch=main",
+      "godel_hex_prefix": "0x1b58b7dc45f650e07b8340c10e0738015bd55136209944"
     },
     {
       "i": 199,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Universal_Solution_ATM.sh",
+      "repo": "letsgo0226/UNIVERSAL_SELF_PRODUCT_SINGULARITY_TM.sh",
       "validated": true,
-      "s_prefix": "TAPE[199] repo=letsgo0226/Universal_Solution_ATM.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1c52b7d37ee33d2f449a04ebce3bdd051b8942f97f4080"
+      "s_prefix": "TAPE[199] repo=letsgo0226/UNIVERSAL_SELF_PRODUCT_SINGULARITY_TM.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1e076175a1438481d9d7ef1926668b8d3ddfab782496ab"
     },
     {
       "i": 200,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Universal_Solution_Turing_Machine.sh",
+      "repo": "letsgo0226/Universal_Solution_ATM.sh",
       "validated": true,
-      "s_prefix": "TAPE[200] repo=letsgo0226/Universal_Solution_Turing_Machine.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1d906de51a34299557a931bf50203ba37cf7cc71cdbc6e"
+      "s_prefix": "TAPE[200] repo=letsgo0226/Universal_Solution_ATM.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1c52b7d37ee3513af03fce7885eb5779e1696bd47798e5"
     },
     {
       "i": 201,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Universal_Turing_Zero_Entropy.sh",
+      "repo": "letsgo0226/Universal_Solution_Turing_Machine.sh",
       "validated": true,
-      "s_prefix": "TAPE[201] repo=letsgo0226/Universal_Turing_Zero_Entropy.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1d1b51868c798cd06beeb63f378bc4b695d8d611b86e44"
+      "s_prefix": "TAPE[201] repo=letsgo0226/Universal_Solution_Turing_Machine.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1d906de51a3429956d2dc730a0acf42d73165b8cfceb6d"
     },
     {
       "i": 202,
       "kind": "tape_cell",
-      "repo": "letsgo0226/UTM-PLEIADES",
+      "repo": "letsgo0226/Universal_Turing_Zero_Entropy.sh",
       "validated": true,
-      "s_prefix": "TAPE[202] repo=letsgo0226/UTM-PLEIADES private=0 branch=main",
-      "godel_hex_prefix": "0x1aec6454cc4ab814d815ed8ef77588af4e5a523255609f"
+      "s_prefix": "TAPE[202] repo=letsgo0226/Universal_Turing_Zero_Entropy.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1d1b51868c798cd0811e0edd2a0908d883e5d118c73e92"
     },
     {
       "i": 203,
       "kind": "tape_cell",
-      "repo": "letsgo0226/UTM.sh",
+      "repo": "letsgo0226/UTM-PLEIADES",
       "validated": true,
-      "s_prefix": "TAPE[203] repo=letsgo0226/UTM.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1a4d09887a8c200687044e25ba20154dfb957782e8f9c0"
+      "s_prefix": "TAPE[203] repo=letsgo0226/UTM-PLEIADES private=0 branch=main",
+      "godel_hex_prefix": "0x1aec6454cc4ab814ebae7775b73ee548a91a87eb4f66f9"
     },
     {
       "i": 204,
       "kind": "tape_cell",
-      "repo": "letsgo0226/UTO-Omega-Film-Studio",
+      "repo": "letsgo0226/UTM.sh",
       "validated": true,
-      "s_prefix": "TAPE[204] repo=letsgo0226/UTO-Omega-Film-Studio private=0 branch=main",
-      "godel_hex_prefix": "0x1be285fcc1f47a91894813b69b75b940851102b4f813cc"
+      "s_prefix": "TAPE[204] repo=letsgo0226/UTM.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1a4d09887a8c20069a28dc14951ad42a6a289cbb7e3480"
     },
     {
       "i": 205,
       "kind": "tape_cell",
-      "repo": "letsgo0226/UTO-Omega-M7",
+      "repo": "letsgo0226/UTO-Omega-Film-Studio",
       "validated": true,
-      "s_prefix": "TAPE[205] repo=letsgo0226/UTO-Omega-M7 private=0 branch=main",
-      "godel_hex_prefix": "0x1aec6454cc4ab81512df8b4336d19e7b5e9af35d4373ac"
+      "s_prefix": "TAPE[205] repo=letsgo0226/UTO-Omega-Film-Studio private=0 branch=main",
+      "godel_hex_prefix": "0x1be285fcc1f47a919d93c261986f3d9bb70190df8ff8a7"
     },
     {
       "i": 206,
       "kind": "tape_cell",
-      "repo": "letsgo0226/UTO-Omega-Music",
+      "repo": "letsgo0226/UTO-Omega-M7",
       "validated": true,
-      "s_prefix": "TAPE[206] repo=letsgo0226/UTO-Omega-Music private=0 branch=main",
-      "godel_hex_prefix": "0x1b3d7a61e41251e9d8e305f82c11d9cd83c07b5c569e42"
+      "s_prefix": "TAPE[206] repo=letsgo0226/UTO-Omega-M7 private=0 branch=main",
+      "godel_hex_prefix": "0x1aec6454cc4ab81526781529f69afb14b95b29163d7a06"
     },
     {
       "i": 207,
       "kind": "tape_cell",
-      "repo": "letsgo0226/Zeta.sh",
+      "repo": "letsgo0226/UTO-Omega-Music",
       "validated": true,
-      "s_prefix": "TAPE[207] repo=letsgo0226/Zeta.sh private=0 branch=main",
-      "godel_hex_prefix": "0x1a6756920306ac26da6a1c6707311bd07597ee71a322a2"
+      "s_prefix": "TAPE[207] repo=letsgo0226/UTO-Omega-Music private=0 branch=main",
+      "godel_hex_prefix": "0x1b3d7a61e41251e9ecb69459d658b89889b99b51dcf356"
     },
     {
       "i": 208,
       "kind": "tape_cell",
+      "repo": "letsgo0226/Zeta.sh",
+      "validated": true,
+      "s_prefix": "TAPE[208] repo=letsgo0226/Zeta.sh private=0 branch=main",
+      "godel_hex_prefix": "0x1a6756920306ac26eda1cee3d106d56bc099a6cf70f29c"
+    },
+    {
+      "i": 209,
+      "kind": "tape_cell",
       "repo": "letsgo0226/Zhuangzi-Jishi-AI",
       "validated": true,
-      "s_prefix": "TAPE[208] repo=letsgo0226/Zhuangzi-Jishi-AI private=0 branch=main",
-      "godel_hex_prefix": "0x1b741094223c5aa02675378b1a5c5731ee35b070ad565e"
+      "s_prefix": "TAPE[209] repo=letsgo0226/Zhuangzi-Jishi-AI private=0 branch=main",
+      "godel_hex_prefix": "0x1b741094223c5aa03a7080dd16596e016905c89f3eada2"
     },
     {
       "i": "facet:identity",
